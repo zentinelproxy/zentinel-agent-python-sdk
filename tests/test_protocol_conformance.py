@@ -4,7 +4,7 @@ These tests verify that the Python SDK produces JSON that is compatible
 with the Rust protocol implementation in zentinel-agent-protocol.
 
 The source of truth is:
-/Users/zara/Development/github.com/zentinelproxy/zentinel/crates/agent-protocol/src/protocol.rs
+crates/agent-protocol/src/protocol.rs in the zentinel repository
 """
 
 import json
